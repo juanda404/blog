@@ -42,4 +42,21 @@ export const blogsPosts = [
       "Exercise can enhance cognitive function and memory.",
     ],
   },
+  {
+    id: 3,
+    title: "Like, love y hate: verbos más -ing en inglés",
+    category: CATEROGIES.PERSONAL_GROWTH,
+    image: "./assets/images/gym1.jpg",
+    date: "2026-12-20",
+    sumary:
+      "Con tres verbos clave, like, love y hate, más el sufijo -ing, puedes describir tus preferencias con naturalidad",
+    content: [
+      "Usa I like cuando tienes una opinión positiva hacia algo.",
+      "Usa I love cuando la emoción es mucho más fuerte y te sientes muy positivo respecto a una actividad o situación.",
+      "Usa I hate cuando quieres expresar rechazo o aversión hacia algo negativo.",
+      "¿Cómo digo que me gusta hacer algo en inglés? Usa I like seguido de un verbo terminado en -ing. Por ejemplo, I like doing puzzles significa me gusta hacer rompecabezas.",
+      "¿Cómo digo que me encanta hacer algo en inglés? Usa I love seguido de un verbo terminado en -ing. Por ejemplo, I love swimming significa me encanta nadar.",
+      "¿Cómo digo que odio hacer algo en inglés? Usa I hate seguido de un verbo terminado en -ing. Por ejemplo, I hate doing homework significa odio hacer la tarea.",
+    ],
+  },
 ];
